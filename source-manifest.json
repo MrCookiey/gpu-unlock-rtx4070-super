@@ -1,0 +1,736 @@
+{
+  "repository": "Parideboy/gpu-unlock-for-windows",
+  "commit": "2ffc3b0039d0e8cfc33d68e7f48dbfbd52e829f8",
+  "blobs": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "size": 27,
+      "sha": "0086358db1eb971c0cfa8739c27518bbc18a5ff4"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/other-card-report.md",
+      "size": 1665,
+      "sha": "f3634f33fcb025f6edec37caf73780c68c1230c8"
+    },
+    {
+      "path": ".gitignore",
+      "size": 460,
+      "sha": "9f69c0dfa23085d37e1f68eeb458bedd5e6507a4"
+    },
+    {
+      "path": "LICENSE",
+      "size": 18092,
+      "sha": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+    },
+    {
+      "path": "NOTICE.md",
+      "size": 3510,
+      "sha": "945f2c9c4ee3af8b450c8cac621c0c44c28bc977"
+    },
+    {
+      "path": "README.md",
+      "size": 17978,
+      "sha": "1cecde3363e59bc9e81be1388fa4a5c533207f1f"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "size": 17557,
+      "sha": "e808d4391c2c5fd2547e8ac6dff9295b591d2c17"
+    },
+    {
+      "path": "docs/MANUAL-zh.md",
+      "size": 20798,
+      "sha": "079c1686c35549c253ab7090a0402dca558231d9"
+    },
+    {
+      "path": "docs/images/main-en.png",
+      "size": 45435,
+      "sha": "88b6dd381ae96493d3157e6192c95de7a69d2bc1"
+    },
+    {
+      "path": "docs/images/main-zh.png",
+      "size": 49972,
+      "sha": "deb5c0639c39e7effc935a0ca90c56a91c42c8d1"
+    },
+    {
+      "path": "efi/LICENSE",
+      "size": 18092,
+      "sha": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+    },
+    {
+      "path": "efi/README.md",
+      "size": 5506,
+      "sha": "96d064324a7200d020b133e3d52541a08e452668"
+    },
+    {
+      "path": "efi/patches/generic-mode.patch",
+      "size": 47289,
+      "sha": "8c4bfc4b19f4a3fe7fb3d354d3cebd7543ba4dcd"
+    },
+    {
+      "path": "efi/windows/THIRD_PARTY_NOTICES.md",
+      "size": 2757,
+      "sha": "560ad370159bebb484101fe09436ffa97011f1dd"
+    },
+    {
+      "path": "efi/windows/build.py",
+      "size": 12093,
+      "sha": "1e363de06853c49d9176990628288d954fc76035"
+    },
+    {
+      "path": "efi/windows/uefi/LICENSES/CMP40HX-MIT.txt",
+      "size": 1057,
+      "sha": "e8a9ddcfd7aa3a16823219c871e2c86786ced226"
+    },
+    {
+      "path": "efi/windows/uefi/LICENSES/EDK2-BSD-2-Clause-Patent.txt",
+      "size": 2681,
+      "sha": "130d11ce18142c975cfab16e69a56157736180eb"
+    },
+    {
+      "path": "efi/windows/uefi/LICENSES/NVIDIA-Driver.txt",
+      "size": 22653,
+      "sha": "eebf02d403f85b2ec5c28fec0716a16e54d20283"
+    },
+    {
+      "path": "efi/windows/uefi/LICENSES/NVIDIA-MIT.txt",
+      "size": 1219,
+      "sha": "56baef3d002d0fd04ae634b7439bf316bd4df779"
+    },
+    {
+      "path": "efi/windows/uefi/app.c",
+      "size": 39739,
+      "sha": "a19cfb8efdfc3b6c4dc6b472ffd229be9d8fc0f4"
+    },
+    {
+      "path": "efi/windows/uefi/app.h",
+      "size": 188,
+      "sha": "078c06f291b1cfa14562f167c6dfc1ed43728542"
+    },
+    {
+      "path": "efi/windows/uefi/app_io.c",
+      "size": 15920,
+      "sha": "d4301dec039408988d5ab1979cd94b383630d86f"
+    },
+    {
+      "path": "efi/windows/uefi/app_io.h",
+      "size": 743,
+      "sha": "a3bc5955c148d953262136ec6a35c818200c5468"
+    },
+    {
+      "path": "efi/windows/uefi/assets.json",
+      "size": 626,
+      "sha": "c988008c13b88b16386ecb1757abf76389b867a8"
+    },
+    {
+      "path": "efi/windows/uefi/board_profile.h",
+      "size": 432,
+      "sha": "40194d4b02203d57a6c070ac7177ea07dee54c58"
+    },
+    {
+      "path": "efi/windows/uefi/board_profile_generic.h",
+      "size": 1853,
+      "sha": "5af5c2dbc414693ffbb52efd7a5f4fd72db7a4c0"
+    },
+    {
+      "path": "efi/windows/uefi/boot_tests.c",
+      "size": 4903,
+      "sha": "270eae317fef039dd5f394d88162f8a9d230a35a"
+    },
+    {
+      "path": "efi/windows/uefi/boot_tests.h",
+      "size": 299,
+      "sha": "8e0c9603f4038965576fbf5c8520f863bec76407"
+    },
+    {
+      "path": "efi/windows/uefi/checks.c",
+      "size": 6612,
+      "sha": "89f6bc2203c744cb1c90542e0831f8763bb6fba9"
+    },
+    {
+      "path": "efi/windows/uefi/checks.h",
+      "size": 783,
+      "sha": "3af530bda8b49c891dc1fe4a67f937fd95ecef01"
+    },
+    {
+      "path": "efi/windows/uefi/compat.c",
+      "size": 5316,
+      "sha": "561d202f32ec6ea31ab775504f7b125b56be73b1"
+    },
+    {
+      "path": "efi/windows/uefi/compat/compat.h",
+      "size": 4358,
+      "sha": "f7632b5c5aa08164e7dd07d09256e578e1f5d3df"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/aperture.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/delay.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/dma-mapping.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/errno.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/firmware.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/io.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/module.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/pci.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/printk.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/slab.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/string.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/timekeeping.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/compat/linux/types.h",
+      "size": 23,
+      "sha": "91d2c1431a02cd766186544a68539affa1340952"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/License.txt",
+      "size": 2681,
+      "sha": "130d11ce18142c975cfab16e69a56157736180eb"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Base.h",
+      "size": 45351,
+      "sha": "47e9478565915ebc20f27475d3f3af3d5b65c1e5"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Guid/FileInfo.h",
+      "size": 1856,
+      "sha": "e88bf87bf06921495b5b83a89c74519598bf1655"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Guid/GlobalVariable.h",
+      "size": 6531,
+      "sha": "ef8deec4e5059311216e9b493ed1dda05f46915b"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Guid/HiiFormMapMethodGuid.h",
+      "size": 433,
+      "sha": "3be8283e64846fa8a29f8c150272d2e4288785b0"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Guid/PcAnsi.h",
+      "size": 1230,
+      "sha": "dcffa8c79da9b496d401bb9f67470beea0c2033f"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Guid/WinCertificate.h",
+      "size": 3346,
+      "sha": "d27d585b19e76b0c06f8e1aa9959bc3f267d0824"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi.h",
+      "size": 457,
+      "sha": "79a37bcff00ad1e7314ee071bf5e662b934d7b13"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi10.h",
+      "size": 19782,
+      "sha": "6ca38a55c19d4f6cc1387ff774a3f09897d18351"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi20.h",
+      "size": 15920,
+      "sha": "fb27830ebef8a3702c249fc4c48524d391b29e24"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi30.h",
+      "size": 22807,
+      "sha": "cc8a8ff830cbc0e18e29e2971a3346be7531100b"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi40.h",
+      "size": 43054,
+      "sha": "6a0aa881a5620dd75028da2bde61fa4ee05afa0e"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi50.h",
+      "size": 72815,
+      "sha": "edb3d59670519f429e02582d4a56a7fd1e26378a"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi51.h",
+      "size": 70880,
+      "sha": "fd9e12c5a23706cd15abf3a2e9a008db9dd6f9c3"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi60.h",
+      "size": 81440,
+      "sha": "aae7b76ab9bfb14b0b3dbd9f09b3529b4e59f8fb"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi61.h",
+      "size": 83208,
+      "sha": "7400888a2cc339a0d6ea3f1d35ea25bcfee7ab59"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi62.h",
+      "size": 103401,
+      "sha": "1e2d6738e57042edefeb8c185f66bf2fbe9c23c9"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi63.h",
+      "size": 103189,
+      "sha": "0d9117e7c3154d073544b8f0cd3f81b157873ba8"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi64.h",
+      "size": 116956,
+      "sha": "458bf3e6e2b94a6b72ad1536d7fe41cceba02969"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi65.h",
+      "size": 119389,
+      "sha": "c3010767eee20b2d9f66af9fcbf2996cb84b4f27"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi66.h",
+      "size": 124173,
+      "sha": "229113dc273f85b6ab5034730ee67fd4009c9139"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Acpi67.h",
+      "size": 125719,
+      "sha": "56e03eee95cd9691110e95677f76fec5a67d9f09"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/AcpiAml.h",
+      "size": 6507,
+      "sha": "fe6b41928508f4710b6653cb72431210eee9cd65"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Bluetooth.h",
+      "size": 1103,
+      "sha": "143d98b60dc51ff9a9706b3a054f29fd09b99741"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Pci.h",
+      "size": 269,
+      "sha": "0f63916e33b6fa497d10ae38d62dff6e1152d952"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Pci22.h",
+      "size": 28748,
+      "sha": "4cff0ae364f55e777db99fdb9c0b64e010f0263e"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Pci23.h",
+      "size": 3017,
+      "sha": "bcb8c55b22c76450cc9a509c6c0393077eddb47a"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/Pci30.h",
+      "size": 1721,
+      "sha": "3d071398a9abf7dfb7aa1b3f7d3bd8dbcc7c3fae"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciCodeId.h",
+      "size": 2304,
+      "sha": "84629ee037b50dfae037c2da80b515d39818c08d"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress21.h",
+      "size": 34086,
+      "sha": "f9cefca3e4897230cdb32e8f68f7eaf90032988d"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress30.h",
+      "size": 2798,
+      "sha": "bd10281120fe4d8e8e95d5155bacdf2ca78c416a"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress31.h",
+      "size": 6591,
+      "sha": "9728e2ef2a1eeb07fb9359d9cdef77f1640a8298"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress40.h",
+      "size": 11238,
+      "sha": "f2595ef4ed41679f5631502625cb08551beba773"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress50.h",
+      "size": 6331,
+      "sha": "a7891370cf8a6340933977bcc9c3f8d520a1615a"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress60.h",
+      "size": 9450,
+      "sha": "eb7d23d45cf7a18bbfe35c9a2a0ed6a2f788884d"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/IndustryStandard/PciExpress70.h",
+      "size": 2906,
+      "sha": "491862980b1036c3233157239857a02de66761d2"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/DevicePath.h",
+      "size": 38897,
+      "sha": "0a8aff6f41871e8b453ffdf18259fa71b457d3df"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/DriverBinding.h",
+      "size": 10359,
+      "sha": "86616e431ab25f2b40d2eb8e8d90df7833f241d3"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/GraphicsOutput.h",
+      "size": 10101,
+      "sha": "fb33077f7d9f826890cbe3f02ed21fc585d7d5e0"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/LoadedImage.h",
+      "size": 2949,
+      "sha": "2f54cc9dfa5c0036b4468b2808eec576fdf2ba69"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/PciIo.h",
+      "size": 25962,
+      "sha": "172136c6c029b4e5a81d8f88f74ddac17f6b21b5"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/SimpleFileSystem.h",
+      "size": 22643,
+      "sha": "dc8a3cba0af2cf5b566d05a43b87183c572efa62"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/SimpleTextIn.h",
+      "size": 3570,
+      "sha": "d081790a6c0ad053502be045c924c229213d53ad"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/SimpleTextInEx.h",
+      "size": 11074,
+      "sha": "89d83db579fc748eccaeb5312f723bffe5d4ce4e"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Protocol/SimpleTextOut.h",
+      "size": 14361,
+      "sha": "2808814444de76ddcff5890cc2b38d615e256892"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi.h",
+      "size": 464,
+      "sha": "9228940cf5a7ad8e13cf11c2f2010a0d49f895be"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi/UefiBaseType.h",
+      "size": 9172,
+      "sha": "5c2522450172d44956a4136bb3311132ae384c6b"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi/UefiGpt.h",
+      "size": 5034,
+      "sha": "e17617df40aa1f4ec98deb7369dfa10a3e32c7c6"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi/UefiInternalFormRepresentation.h",
+      "size": 60207,
+      "sha": "651f0f5d1c7e2b7f59003c48199c1a92757cb047"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi/UefiMultiPhase.h",
+      "size": 8716,
+      "sha": "49d0898cba083935f66bd16ea68a3b8400d358c7"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi/UefiPxe.h",
+      "size": 49665,
+      "sha": "aa48f65c95f0cd92a7b99d03cfb59967a5caf5c5"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/Uefi/UefiSpec.h",
+      "size": 95496,
+      "sha": "0be943f72d6d28dc235518d6c839d8f92d191f12"
+    },
+    {
+      "path": "efi/windows/uefi/edk2/MdePkg/Include/X64/ProcessorBind.h",
+      "size": 7471,
+      "sha": "703421a6ee760b72466a6aeec46696f5849e62a8"
+    },
+    {
+      "path": "efi/windows/uefi/format.c",
+      "size": 2603,
+      "sha": "f32ab664faff191d3682089eae14e4ddc11e88fb"
+    },
+    {
+      "path": "efi/windows/uefi/format.h",
+      "size": 213,
+      "sha": "85f7e0818217a606703b43f0bbd67c7d08a1640f"
+    },
+    {
+      "path": "efi/windows/uefi/handoff.inc",
+      "size": 10591,
+      "sha": "b0230faf5774287c56a97d78c1f3dad5cbb34540"
+    },
+    {
+      "path": "efi/windows/uefi/ownership.c",
+      "size": 10571,
+      "sha": "4a6d8ef24b7c4c733fb01a25d5e3713ff88bed50"
+    },
+    {
+      "path": "efi/windows/uefi/ownership.h",
+      "size": 854,
+      "sha": "b105779b49829d2321beaa339959b7debe573062"
+    },
+    {
+      "path": "efi/windows/uefi/port.c",
+      "size": 13613,
+      "sha": "3b4cb29686c443eda68c20fd89f09eb24394fc85"
+    },
+    {
+      "path": "efi/windows/uefi/port.h",
+      "size": 2390,
+      "sha": "784895221a8722912c5cc576f7ab0ec1146cdf0b"
+    },
+    {
+      "path": "efi/windows/uefi/probe.c",
+      "size": 6733,
+      "sha": "927ccbaf0cd3997c5e663bcd17fe9491a4821822"
+    },
+    {
+      "path": "efi/windows/uefi/prom_profile.h",
+      "size": 156,
+      "sha": "85cacfd4c75edfa66248382ad0e72f56c2fc0974"
+    },
+    {
+      "path": "efi/windows/uefi/research.c",
+      "size": 6559,
+      "sha": "56e175b466ac92949689dd22cfa799b16f0f497e"
+    },
+    {
+      "path": "efi/windows/uefi/research.h",
+      "size": 338,
+      "sha": "4cd0deccd20eb6575f23bb4fc177d3a386031267"
+    },
+    {
+      "path": "efi/windows/uefi/runtime.c",
+      "size": 1024,
+      "sha": "488032355b39deba5bdfc0253fb51fdac64b6da6"
+    },
+    {
+      "path": "efi/windows/uefi/runtime.h",
+      "size": 261,
+      "sha": "655814aaf5ae3400390d1b3b3ef5df6c777a1423"
+    },
+    {
+      "path": "efi/windows/uefi/security.h",
+      "size": 694,
+      "sha": "430e2f5658b11bb1fdb64576a4c30ab7f9709420"
+    },
+    {
+      "path": "efi/windows/uefi/sha256.c",
+      "size": 5299,
+      "sha": "21e7819aff61b6d2216c1779e0025f8a74810ebe"
+    },
+    {
+      "path": "efi/windows/uefi/sha256.h",
+      "size": 670,
+      "sha": "2131b7ad95bea3e015f384906d6e12d0942b54bb"
+    },
+    {
+      "path": "efi/windows/uefi/state_checks.h",
+      "size": 397,
+      "sha": "2eaff042633863735b8b441b1c3358187dcf6e40"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/diagnostic.h",
+      "size": 990,
+      "sha": "57aa7dee93437fc05aeff947592679abf9a6f0b9"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/gfw_eval.c",
+      "size": 964,
+      "sha": "0ca74b24b35fae2ac73ab45853bfc791dd67b615"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/gfw_eval.h",
+      "size": 1314,
+      "sha": "f721971c2dd7f32cf0f26c4fefc0611f58195e09"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/layout_610.c",
+      "size": 2807,
+      "sha": "0c91328b496e43001457a96563c5a0b28b3e8251"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/layout_610.h",
+      "size": 815,
+      "sha": "67d9203c67bc5842ba42cbb7e291ab70bc62866a"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/prep_610.c",
+      "size": 7762,
+      "sha": "6013f57cb50bf6afc03a9ecc80ea04213b5258b7"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/prep_610.h",
+      "size": 2361,
+      "sha": "4df2916d5e3e86c17da36d602b524de1eaa44d05"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/sec2_observe.inc",
+      "size": 5502,
+      "sha": "b20c6197f7befe3a8a8466237090e6877c27d147"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/unlock_610.c",
+      "size": 65441,
+      "sha": "d950dd4df866c9bac6f2ff22c457fccbec35d28c"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/unlock_610.h",
+      "size": 1067,
+      "sha": "dbca2d9ca5b6dd729f76779a3df549a0955a7a35"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/vbios_610.c",
+      "size": 10152,
+      "sha": "fa5a59d23b46dc3e9b1888217466843877a833a0"
+    },
+    {
+      "path": "efi/windows/uefi/vendor/vbios_610.h",
+      "size": 1102,
+      "sha": "eaee82c306f920ca53cec51f020ac66a66b321b8"
+    },
+    {
+      "path": "installer/GPU-Unlock-Installer.cmd",
+      "size": 84,
+      "sha": "c53d65e6a65fdda9ee963fd53cb561ee351e6864"
+    },
+    {
+      "path": "installer/README.txt",
+      "size": 3107,
+      "sha": "e8017b3c88da95cc63de27abe1f9f78c91c5218e"
+    },
+    {
+      "path": "installer/core.ps1",
+      "size": 81847,
+      "sha": "5d0201d53f8698ad3a0739136154c52500c25e28"
+    },
+    {
+      "path": "installer/gui.ps1",
+      "size": 53623,
+      "sha": "dcc49a420f1140f246b83efe9aed9658daddd6ae"
+    },
+    {
+      "path": "installer/payload/LICENSE-GPL-2.0.txt",
+      "size": 18092,
+      "sha": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+    },
+    {
+      "path": "installer/payload/gpuunlock.efi",
+      "size": 96256,
+      "sha": "5e13f40c50aac8c3f590714e6b34d824fe224b36"
+    },
+    {
+      "path": "installer/payload/manifest.json",
+      "size": 4113,
+      "sha": "da83868c270cde578f539c816de2459676c39dee"
+    },
+    {
+      "path": "installer/payload/shim/COPYRIGHT",
+      "size": 1411,
+      "sha": "3b5a464090585a9b2da0280b59f3fb758e0bfefd"
+    },
+    {
+      "path": "installer/payload/shim/debian-copyright.txt",
+      "size": 2090,
+      "sha": "750601217ce125d1026c780723a1dc506fafdc86"
+    },
+    {
+      "path": "installer/payload/shim/mmx64.efi",
+      "size": 873904,
+      "sha": "fd857dab366370644d5c88a148c6c9cff4a801c0"
+    },
+    {
+      "path": "installer/payload/shim/shimx64.efi",
+      "size": 1036152,
+      "sha": "2489cb819baabcb56f70f0ebf6c74d00b211b702"
+    },
+    {
+      "path": "installer/payload/tools/firmware/NOTICE.md",
+      "size": 3663,
+      "sha": "af0dddcd0e65cff27eff23fe22a590ae1178d26c"
+    },
+    {
+      "path": "installer/payload/tools/firmware/ada-610.43.03.json",
+      "size": 2436,
+      "sha": "85d745ecf565fd289dd56fb99e6520377939ed73"
+    },
+    {
+      "path": "installer/payload/tools/firmware/artifacts-610.43.03.json",
+      "size": 11913,
+      "sha": "2718960aba9619096e930912271798b3dd447acc"
+    },
+    {
+      "path": "installer/payload/tools/firmware/extract_boot_assets.py",
+      "size": 7390,
+      "sha": "a919a83759e367220948839f9501c695b8a86b50"
+    },
+    {
+      "path": "installer/payload/tools/firmware/fetch_artifacts.py",
+      "size": 3133,
+      "sha": "ce06c4cf1f7bbe8bbec2e949eb0d63de856256c4"
+    },
+    {
+      "path": "installer/payload/tools/firmware/generate_v67.py",
+      "size": 6879,
+      "sha": "91f9fe622b26b3f9126a048ae7c3df794b4c7ff4"
+    },
+    {
+      "path": "installer/payload/tools/windows/prepare_assets.py",
+      "size": 2522,
+      "sha": "edff6c3bf0ad8e6fe73921fb8e3383c59d2f4be6"
+    },
+    {
+      "path": "tools/bench_gemm.py",
+      "size": 3856,
+      "sha": "40b38df467a74567cb3260d008f4ea6fd0c0663e"
+    }
+  ]
+}

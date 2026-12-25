@@ -1,0 +1,22 @@
+# Local build artefacts, firmware, and tooling
+build-runs/
+dual-monitor-runs/
+rollback-*/
+bench-env/
+bench-4096.py
+*-results.txt
+*.efi
+*.EFI
+*.zip
+*.bin
+*.log
+PROFILE.TXT
+REPORT.TXT
+ARMED.TXT
+AUTO.TXT
+BUILD-REPORT.json
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key

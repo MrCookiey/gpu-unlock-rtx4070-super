@@ -1,0 +1,72 @@
+--- a/efi/windows/uefi/ownership.c
++++ b/efi/windows/uefi/ownership.c
+@@ -100,6 +100,56 @@
+   GuSha256(path,bytes,child->path_sha256);
+   return EFI_SUCCESS;
+ }
++/* PR #4, adapted: distinguish a positively absent GOP (EFI_UNSUPPORTED)
++ * or a valid GOP whose framebuffer base AND size are zero from unknown
++ * lookup failures, partial framebuffer state, and live output. Pin inactive
++ * children in the same owner snapshot, so later topology changes abort. */
++static EFI_STATUS DisplayChildInactive(const OWNER_RECORD *Record,GU_RELEASE_OWNER *Owner,
++                                        EFI_SYSTEM_TABLE *Table) {
++  const EFI_OPEN_PROTOCOL_INFORMATION_ENTRY *e=&Record->entry;
++  if(e->Attributes!=EFI_OPEN_PROTOCOL_BY_CHILD_CONTROLLER || e->AgentHandle!=Owner->agent ||
++     e->OpenCount!=1 || !e->ControllerHandle || e->ControllerHandle==Gu.handle ||
++     e->ControllerHandle==Gu.image || ConsoleHandle(Table,e->ControllerHandle) ||
++     Owner->child_count>=GU_MAX_DISPLAY_CHILDREN ||
++     (memcmp(&Record->protocol,&PciGuid,sizeof(PciGuid)) &&
++      memcmp(&Record->protocol,&PathGuid,sizeof(PathGuid))))return EFI_ACCESS_DENIED;
++  EFI_GRAPHICS_OUTPUT_PROTOCOL *gop=NULL;
++  EFI_STATUS status=Gu.bs->HandleProtocol(e->ControllerHandle,&GopGuid,(VOID **)&gop);
++  if(status==EFI_UNSUPPORTED) {
++    if(gop)return EFI_COMPROMISED_DATA;
++  } else if(status==EFI_SUCCESS) {
++    if(!gop || !gop->Mode)return EFI_COMPROMISED_DATA;
++    if(gop->Mode->FrameBufferBase || gop->Mode->FrameBufferSize)return EFI_UNSUPPORTED;
++  } else {
++    return EFI_ERROR(status)?status:EFI_COMPROMISED_DATA;
++  }
++  EFI_DEVICE_PATH_PROTOCOL *path=NULL;
++  status=Gu.bs->HandleProtocol(e->ControllerHandle,&PathGuid,(VOID **)&path);
++  if(status!=EFI_SUCCESS || !path || !Gu.bs->LocateDevicePath)return EFI_UNSUPPORTED;
++  UINTN bytes=0;BOOLEAN end=FALSE;
++  for(UINTN i=0;i<128 && bytes<=4092;i++) {
++    EFI_DEVICE_PATH_PROTOCOL *node=(VOID *)((UINT8 *)path+bytes);
++    UINTN length=node->Length[0]+((UINTN)node->Length[1]<<8);
++    if(length<4 || length>4096-bytes)return EFI_COMPROMISED_DATA;
++    bytes+=length;
++    if(node->Type==END_DEVICE_PATH_TYPE) {
++      if(node->SubType!=END_ENTIRE_DEVICE_PATH_SUBTYPE || length!=4)return EFI_UNSUPPORTED;
++      end=TRUE;break;
++    }
++  }
++  if(!end)return EFI_COMPROMISED_DATA;
++  EFI_DEVICE_PATH_PROTOCOL *remaining=path;EFI_HANDLE parent=NULL;
++  status=Gu.bs->LocateDevicePath(&PciGuid,&remaining,&parent);
++  if(status!=EFI_SUCCESS || parent!=Gu.handle)return EFI_ACCESS_DENIED;
++  for(UINTN i=0;i<Owner->child_count;i++)
++    if(Owner->children[i].handle==e->ControllerHandle &&
++       !memcmp(&Owner->children[i].protocol,&Record->protocol,sizeof(EFI_GUID)))return EFI_COMPROMISED_DATA;
++  GU_DISPLAY_CHILD *child=&Owner->children[Owner->child_count++];
++  child->handle=e->ControllerHandle;child->protocol=Record->protocol;child->gop=gop;
++  child->framebuffer=0;child->framebuffer_size=0;
++  GuSha256(path,bytes,child->path_sha256);
++  return EFI_SUCCESS;
++}
+ EFI_STATUS GuFindReleaseOwner(EFI_SYSTEM_TABLE *Table,GU_RELEASE_OWNER *Owner,BOOLEAN Log) {
+   OWNER_RECORD records[MAX_RECORDS];UINTN count=0,drivers=0;memset(Owner,0,sizeof(*Owner));
+   if(!Gu.bs->DisconnectController || Gu.owned)return EFI_UNSUPPORTED;
+@@ -123,6 +173,12 @@
+       if(Log)GuLog("display child: record=%u handle=%#llx agent=%#llx status=%#llx\n",
+         (unsigned)i,(unsigned long long)(UINTN)e->ControllerHandle,
+         (unsigned long long)(UINTN)e->AgentHandle,(unsigned long long)status);
++      if(status==EFI_UNSUPPORTED) {
++        EFI_STATUS inactive=DisplayChildInactive(&records[i],Owner,Table);
++        if(Log)GuLog("display child inactive check: record=%u handle=%#llx status=%#llx\n",
++          (unsigned)i,(unsigned long long)(UINTN)e->ControllerHandle,(unsigned long long)inactive);
++        if(!EFI_ERROR(inactive))status=EFI_SUCCESS;
++      }
+       if(EFI_ERROR(status))return status;
+       continue;
+     }
